@@ -26,9 +26,9 @@ Taking partial derivatives and setting to zero gives the normal equations. In ma
 XᵀXβ̂ = Xᵀy  →  β̂ = (XᵀX)⁻¹Xᵀy
 ```
 
-The standard errors come from `Var(β̂) = σ²(XᵀX)⁻¹` where `σ² = RSS/(n-k)`. The (n-k) denominator is the degrees-of-freedom correction — dividing by n would understate the error variance.
+The standard errors come from `Var(β̂) = σ²(XᵀX)⁻¹` where `σ² = RSS/(n-k)`. The (n-k) denominator is the degrees-of-freedom correction; dividing by n would understate the error variance.
 
-**When this is reliable:** Under the Gauss-Markov assumptions (linearity, no perfect multicollinearity, exogeneity, homoscedasticity, no autocorrelation), OLS is BLUE — Best Linear Unbiased Estimator. The problem is that macroeconomic data violates several of these.
+**When this is reliable:** Under the Gauss-Markov assumptions (linearity, no perfect multicollinearity, exogeneity, homoscedasticity, no autocorrelation), OLS is BLUE (Best Linear Unbiased Estimator). The problem is that macroeconomic data violates several of these.
 
 ## Results
 
@@ -39,9 +39,9 @@ R² = 0.51  (t-stat on slope = -4.77)
 ```
 A 1pp rise in unemployment is associated with a 0.95pp fall in wage growth. The negative slope is consistent with the original Phillips (1958) relationship.
 
-**Durbin-Watson = 0.47** — well below 2, indicating strong positive autocorrelation. This motivates checking the conventional standard errors against an autocorrelation-robust estimate. In this sample, the Newey-West HAC calculation gives larger estimates: the intercept SE is 47% larger than OLS (1.65 vs 1.12), and the slope SE is 22% larger (0.24 vs 0.20). With n=24, the data-driven bandwidth formula gives m=1, so the calculation includes one lag; this does not establish that the remaining dependence is adequately represented. The Chow test for a structural break at 2022 gives F = 4.97, p = 0.018 under the classical test calculation. Residual dependence and a post-2022 subsample of only two observations limit the interpretation; this is not presented as a defensible rejection of stability.
+**Durbin-Watson = 0.47**, well below 2, indicating strong positive autocorrelation. This motivates checking the conventional standard errors against an autocorrelation-robust estimate. In this sample, the Newey-West HAC calculation gives larger estimates: the intercept SE is 47% larger than OLS (1.65 vs 1.12), and the slope SE is 22% larger (0.24 vs 0.20). With n=24, the data-driven bandwidth formula gives m=1, so the calculation includes one lag; this does not establish that the remaining dependence is adequately represented. The Chow test for a structural break at 2022 gives F = 4.97, p = 0.018 under the classical test calculation. Residual dependence and a post-2022 subsample of only two observations limit the interpretation; this is not presented as a defensible rejection of stability.
 
-**Fisher equation:** β̂ = 0.054 (not significantly different from 0, let alone 1). The model predicts rates should track inflation one-for-one. They didn't over this period — the BoE was stuck near the zero lower bound for most of 2010–2021, so rates barely moved while inflation varied.
+**Fisher equation:** β̂ = 0.054 (not significantly different from 0, let alone 1). The model predicts rates should track inflation one-for-one. They didn't over this period: the BoE was stuck near the zero lower bound for most of 2010–2021, so rates barely moved while inflation varied.
 
 **2022 structural break:** Splitting the sample at 2022 gives:
 - Pre-2022: slope = -0.75, intercept = 7.81
@@ -51,7 +51,7 @@ With two observations and two fitted coefficients, the later line is saturated. 
 
 ## The simultaneity problem
 
-The deepest issue: unemployment and wages are simultaneously determined. High wages reduce labour demand (→ higher unemployment). High unemployment reduces bargaining power (→ lower wages). OLS can't separate these because the assumption E[ε|X] = 0 is violated. The coefficient -0.95 captures correlation, not necessarily causation. Fixing this properly requires instrumental variables — something I know I'd need to add for a rigorous treatment.
+The deepest issue: unemployment and wages are simultaneously determined. High wages reduce labour demand (→ higher unemployment). High unemployment reduces bargaining power (→ lower wages). OLS can't separate these because the assumption E[ε|X] = 0 is violated. The coefficient -0.95 captures correlation, not necessarily causation. Fixing this properly requires instrumental variables, something I know I'd need to add for a rigorous treatment.
 
 ## Running
 

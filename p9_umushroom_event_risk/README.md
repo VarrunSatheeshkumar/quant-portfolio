@@ -2,7 +2,7 @@
 
 [Portfolio home](../README.md)
 
-A two-person event-driven £100k paper portfolio (8 positions, 20% cash) timed to earnings and trading updates before the Stage 1 cut-off on 20 Nov; I built the risk model. The model measures where the portfolio's two-week risk sits. Every figure below is a model output from before the window. The realised result is scored in [P10, the post-mortem](../p10_umushroom_post_mortem/): the portfolio lost 8.53%, 2.2 standard deviations of this model's forecast, past the 95% VaR and short of the 99%.
+A two-person event-driven £100k paper portfolio (8 positions, 20% cash) timed to earnings and trading updates before the Stage 1 cut-off on 20 Nov; I built the risk model. The model measures where the portfolio's two-week risk sits. Every figure below is a model output from before the window. The realised result is scored in [P10, the post-mortem](../p10_umushroom_post_mortem/): the portfolio lost 8.53%, 2.2 standard deviations of this model's forecast, past the 95% VaR and short of the 99%. Final competition result: 6th in the Bristol heat, reached the Stage 2 pitch round.
 
 **Protocol.** Model code, the 6 Nov data cutoff and the call ledger were fixed before the evaluation window (9–20 Nov) and are not refitted afterwards; the weights actually held are recorded in the rebalance section. The portfolio is scored once by the competition, at its value on the 20 Nov close, the Stage 1 cut-off. Some competition pages still showed a 22 Nov lock date; the organisers' support team confirmed 20 Nov. The platform's figure for that close was read on 21 Nov. This is a prospective demonstration of process; it does not establish risk calibration or trading skill.
 
@@ -30,7 +30,7 @@ Deploy trigger = a one-day fall of two daily standard deviations, the size of mo
 
 ## Rebalance: halfway to equal risk (`compare.py`)
 
-Holding 4th place of 52 in the University of Bristol heat (team-reported; top 10 qualify) argued for protecting rank: move halfway from the current weights towards equal risk, rounded to 0.5% and keeping cash at 20%. The BAE and Ethereum steps were executed on 9 Nov. On 10 Nov, before any catalyst, the team kept the remaining initial weights, accepting the higher modelled risk because the ranked score rewards dispersion.
+Holding 4th place of 52 in the University of Bristol heat at the time (team-reported; top 10 qualify) argued for protecting rank: move halfway from the current weights towards equal risk, rounded to 0.5% and keeping cash at 20%. The BAE and Ethereum steps were executed on 9 Nov. On 10 Nov, before any catalyst, the team kept the remaining initial weights, accepting the higher modelled risk because the ranked score rewards dispersion.
 
 Weights as held from 10 Nov (team-reported): NVIDIA 14.3%, Applied Materials 10.9%, Walmart 9.9%, Home Depot 10.2%, BAE 12.4%, Rolls-Royce 10.4%, Bitcoin 9.7%, Ethereum 5.8%, cash 16.5%. [P10](../p10_umushroom_post_mortem/) scores the held book and holds all three P9 sizings unchanged from the actual fills.
 

@@ -1,4 +1,4 @@
-# Presentation verification — 2026-09-14
+# Presentation verification, 2026-09-14
 
 Scope: the presentation edits from baseline `b8c41b8`, recorded in housekeeping commit `813bddd` and readability commit `370936c`, plus the correction-record backlinks added during verification. This is a document check, not another statistical audit.
 

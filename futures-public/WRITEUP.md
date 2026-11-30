@@ -20,7 +20,7 @@ P9 ([`../p9_umushroom_event_risk/`](../p9_umushroom_event_risk/)) is run under a
 
 The projected edge/cost ratio is 2.3 under an assumed gross Sharpe of 0.4 and the specified cost and schedule model; the median modelled round trip is 2.7 bp, 4.1 % of the median daily dollar move over the final 250 observations.
 
-Three signals — trend, carry and value — were specified in advance with a modelled cost and a drawdown-mandate simulator, on daily futures data from free sources across 13–27 markets. The cost ratio was projected before the signals were evaluated. It was computed without evaluating any strategy's realised return; the return panel was read to compute dollar volatility.
+Three signals (trend, carry and value) were specified in advance with a modelled cost and a drawdown-mandate simulator, on daily futures data from free sources across 13–27 markets. The cost ratio was projected before the signals were evaluated. It was computed without evaluating any strategy's realised return; the return panel was read to compute dollar volatility.
 
 Twenty further candidate claims were then recorded in a private local repository in commits preceding the result commits; this is not verifiable from the public repository, and it is commit order, not execution order. The registered clearing rule is a two-sided cutoff of t ≥ 3.02 at α = 0.05/20.
 
@@ -118,7 +118,7 @@ The positive control: on SPY's overnight return, `block_se` and one sign-flipped
 
 <a id="c18-crypto-funding-rate-carry"></a>
 
-### C18 — Crypto funding-rate carry
+### C18: Crypto funding-rate carry
 
 C18 (crypto funding-rate carry): gross alpha +1.015 %/wk, month-block SE 0.27, t 3.73, over 342 weeks, ~109 symbols, 22 names per leg on average (max 29).
 

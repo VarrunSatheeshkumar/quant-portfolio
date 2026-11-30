@@ -4,7 +4,7 @@ JustWalk is a clean energy startup I founded. We secured £50,000 from Vodafone 
 
 ## The three questions
 
-A note on the data: the footfall series in this model is simulated — Poisson arrivals with a time-varying intraday, weekday and seasonal rate — rather than telemetry from the Paddington tiles. The purpose is to test the energy, DCF and anomaly-detection logic against a known ground truth, which is also why the anomaly section injects known anomalies and checks whether the detector recovers them. The site parameters (tile count, cost, maintenance, electricity rate) are real.
+A note on the data: the footfall series in this model is simulated (Poisson arrivals with a time-varying intraday, weekday and seasonal rate) rather than telemetry from the Paddington tiles. The purpose is to test the energy, DCF and anomaly-detection logic against a known ground truth, which is also why the anomaly section injects known anomalies and checks whether the detector recovers them. The site parameters (tile count, cost, maintenance, electricity rate) are real.
 
 **1. How much energy does it actually generate?**
 
@@ -14,7 +14,7 @@ The energy model starts from physics rather than assumptions. A person stepping 
 Energy (Wh) = persons × 2 steps × 2.5J × 0.22 × n_tiles / 3600
 ```
 
-At the Vodafone office site with 50 tiles: ~6.6 kWh per year, worth about £2. That number is not a modelling error — piezoelectric energy density is genuinely low.
+At the Vodafone office site with 50 tiles: ~6.6 kWh per year, worth about £2. That number is not a modelling error; piezoelectric energy density is genuinely low.
 
 **2. Is the investment financially viable?**
 
@@ -32,9 +32,9 @@ Z-score anomaly detection on a 28-day rolling window. Flags days where footfall 
 
 NPV = -CapEx + Σ CF_t/(1+r)^t where CF_t includes 1%/year tile degradation.
 
-IRR is found using Newton-Raphson on NPV(r) = 0. The derivative (dNPV/dr) is the duration of the cash flow stream. When cash flows are always negative (office case), no real IRR exists — the code returns None rather than a nonsensical number.
+IRR is found using Newton-Raphson on NPV(r) = 0. The derivative (dNPV/dr) is the duration of the cash flow stream. When cash flows are always negative (office case), no real IRR exists, so the code returns None rather than a nonsensical number.
 
-Monte Carlo simulation samples each uncertain parameter (joules per step, efficiency, electricity rate, degradation) from a Normal distribution and computes 5,000 NPV scenarios. This gives a distribution rather than a point estimate — more honest for decision-making.
+Monte Carlo simulation samples each uncertain parameter (joules per step, efficiency, electricity rate, degradation) from a Normal distribution and computes 5,000 NPV scenarios. This gives a distribution rather than a point estimate, which is more honest for decision-making.
 
 ## Running
 
