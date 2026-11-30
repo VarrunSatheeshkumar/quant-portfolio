@@ -1,6 +1,6 @@
 # JustWalk: Quantitative Analytics Model
 
-JustWalk is a clean energy startup I founded. We secured £50,000 from Vodafone and installed piezoelectric floor tiles at their London Paddington office. This model was built to answer three questions that kept coming up in conversations with the Vodafone team and potential investors.
+JustWalk is a clean energy startup I co-founded. We secured £50,000 from Vodafone and installed piezoelectric floor tiles at their London Paddington office. This model was built to answer three questions that kept coming up in conversations with the Vodafone team and potential investors.
 
 ## The three questions
 

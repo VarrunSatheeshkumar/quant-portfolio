@@ -55,7 +55,7 @@ Continuation after unpredicted prints at 30 minutes is **−0.3 [−4.8, 4.0] bp
 - **P1 [Options pricing](p1_black_scholes/):** European pricing, five Greeks, Newton–Raphson implied volatility and a CRR binomial tree; tree/formula comparisons and stylised volatility-skew inputs.
 - **P2 [Portfolio optimisation](p2_markowitz/):** efficient frontiers and weight sensitivity across simulated estimation windows. Covariance shrinkage does not resolve uncertainty in expected returns.
 - **P3 [UK macro regressions](p3_econometrics/):** OLS from the normal equations and residual diagnostics. Dependence limits inference; the later subsample of the 2022 split has only two observations.
-- **P4 [JustWalk investment model](p4_justwalk/):** unit economics, DCF and a Monte Carlo footfall simulation for a company I founded, which secured £50,000 and installed tiles at Vodafone's Paddington office. The office model yields about £2/year in electricity revenue; the positive hub scenario depends on assumed SaaS revenue.
+- **P4 [JustWalk investment model](p4_justwalk/):** unit economics, DCF and a Monte Carlo footfall simulation for a company I co-founded, which secured £50,000 and installed tiles at Vodafone's Paddington office. The office model yields about £2/year in electricity revenue; the positive hub scenario depends on assumed SaaS revenue.
 - **P5 [UK gilt crisis](p5_market_report/market_insight_report.md):** an interpretive report on the fiscal announcement, LDI leverage and pre-existing market fragility; no separately identified causal estimate.
 
 ## Evidence and reproduction
