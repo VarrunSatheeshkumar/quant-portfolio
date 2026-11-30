@@ -41,7 +41,7 @@ A 1pp rise in unemployment is associated with a 0.95pp fall in wage growth. The 
 
 **Durbin-Watson = 0.47**, well below 2, indicating strong positive autocorrelation. This motivates checking the conventional standard errors against an autocorrelation-robust estimate. In this sample, the Newey-West HAC calculation gives larger estimates: the intercept SE is 47% larger than OLS (1.65 vs 1.12), and the slope SE is 22% larger (0.24 vs 0.20). With n=24, the data-driven bandwidth formula gives m=1, so the calculation includes one lag; this does not establish that the remaining dependence is adequately represented. The Chow test for a structural break at 2022 gives F = 4.97, p = 0.018 under the classical test calculation. Residual dependence and a post-2022 subsample of only two observations limit the interpretation; this is not presented as a defensible rejection of stability.
 
-**Fisher equation:** β̂ = 0.054 (not significantly different from 0, let alone 1). The model predicts rates should track inflation one-for-one. They didn't over this period: the BoE was stuck near the zero lower bound for most of 2010–2021, so rates barely moved while inflation varied.
+**Fisher equation:** β̂ = 0.054 (conventional OLS SE 0.241; 95% interval −0.445 to 0.554). That is not significantly different from 0, and it is significantly below the one-for-one value of 1 (t = −3.93). The model predicts rates should track inflation one-for-one. They didn't over this period: the BoE was stuck near the zero lower bound for most of 2010–2021, so rates barely moved while inflation varied.
 
 **2022 structural break:** Splitting the sample at 2022 gives:
 - Pre-2022: slope = -0.75, intercept = 7.81
