@@ -88,7 +88,7 @@ C9, C1, C11 and C15 returned the registered sign; C2 did not.
 
 | Candidate | Measurement |
 | --- | --- |
-| Skewness premium (C9) and roll-gap carry (C1) | C9 (t 2.12) and C1 (t 2.48) exceed the unadjusted 5 % cutoff and not the registered corrected cutoff of 3.02 — an explicitly unadjusted diagnostic, not a clearance. |
+| Skewness premium (C9) and roll-gap carry (C1) | C9 (t 2.12) and C1 (t 2.48) exceed the unadjusted 5 % cutoff and not the registered corrected cutoff of 3.02; this is an explicitly unadjusted diagnostic, not a clearance. |
 | Treasury auction concession (C11) | C11: +0.17σ, t = 1.72. |
 | Post-EIA-report drift (C15) | C15: +0.06σ, t = 1.58, obtained after a candidate had cleared, contrary to the registered clear-halt (see the halt-rule record below). |
 | VIX-regime exposure cap (C19) | C19 (a VIX-regime exposure cap): Δbreach_daily −0.5 points, t = −0.32, monthly-block SE on overlapping 60-day windows. |
@@ -113,7 +113,7 @@ The positive control: on SPY's overnight return, `block_se` and one sign-flipped
 
 - Question: whether the inference helpers return a known effect.
 - Established: the measurements above.
-- Unresolved: whether the futures stitching, sizing, roll and cost code paths recover a known effect — not tested.
+- Unresolved: whether the futures stitching, sizing, roll and cost code paths recover a known effect (not tested).
 - Decision: stopped; a control through the full machinery was not run.
 
 <a id="c18-crypto-funding-rate-carry"></a>
@@ -126,7 +126,7 @@ The funding-carry candidate's placebo uses 400 books with symbols assigned at ra
 
 The candidate uses a universe of Binance USDT perpetuals with status TRADING at fetch time and at least three years of history; the universe is survivor-conditioned, and the direction of bias is not computed anywhere.
 
-Gross point estimates by period: +2.25 %/wk in 2020–21, +0.55 %/wk from 2022, with the 2022-on price leg +0.08 (t 0.4) and the 2022-on sub-sample t = 2.69. The funding leg — future funding received on a book selected by trailing funding — is +0.47 %/wk (SE 0.03) after 2021.
+Gross point estimates by period: +2.25 %/wk in 2020–21, +0.55 %/wk from 2022, with the 2022-on price leg +0.08 (t 0.4) and the 2022-on sub-sample t = 2.69. The funding leg (future funding received on a book selected by trailing funding) is +0.47 %/wk (SE 0.03) after 2021.
 
 The charged cost, 0.083 %/wk, prices a one-leg round trip on the share of names replaced. The sum of absolute target-weight changes is 1.9 × one leg's notional per week (drift ignored); at 10 bp per side that is 0.19 %/wk, at 25 bp 0.47 %/wk. Net alpha with costs entered into the weekly series has not been computed. Whether C18 would clear with costs in the series: unknown.
 

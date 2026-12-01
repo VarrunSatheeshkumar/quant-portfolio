@@ -24,7 +24,7 @@ Neither research programme found a tradable edge, and that is reported as such. 
 
 The brief said the portfolio was "40% risk-on". With correlations and earnings jumps included, those four positions carried 80% of modelled risk, and Walmart's 10% of capital carried 2%. The comparison was a halfway rebalance to equal risk, keeping every catalyst, at a cost of about £500–800 of modelled upside in a strong fortnight. The team executed the BAE and Ethereum steps and, on 10 Nov, before any catalyst, kept the remaining initial weights because the ranked score rewards dispersion. P9's two-week volatility forecast was 3.91% for the planned book against 3.40% for the halfway one; P10's Yahoo-based estimate at the weights actually held on 9 Nov is 4.19%. P10 scores both sizings. The result holds without shrinkage, with past event days kept in, and with the UK jump sizes set to 0% or 5%. Every figure is a model output; the realised result is in P10.
 
-→ [Model, ledger and outputs](p9_umushroom_event_risk/) · [Rebalance comparison](p9_umushroom_event_risk/README.md#rebalance-halfway-to-equal-risk-comparepy)
+→ [The model with its ledger and outputs](p9_umushroom_event_risk/) · [Rebalance comparison](p9_umushroom_event_risk/README.md#rebalance-halfway-to-equal-risk-comparepy)
 
 ### P10: Scoring the forecast
 
@@ -32,7 +32,7 @@ The portfolio lost 8.53% over the window, 2.2 standard deviations of P9's frozen
 
 **Decision:** drop the report-day calls, size by equal risk across five sleeves with a 15% name cap, sell only when a written thesis test fails, and stress with the observed decline rather than an assumed one.
 
-→ [Post-mortem, code and tests](p10_umushroom_post_mortem/)
+→ [Post-mortem with code and tests](p10_umushroom_post_mortem/)
 
 ### P8: From signals to a costed portfolio
 
@@ -60,11 +60,11 @@ Continuation after unpredicted prints at 30 minutes is **−0.3 [−4.8, 4.0] bp
 
 ## Evidence and reproduction
 
-P7 and P8 demonstrate research construction and inference practice; neither establishes a tradable strategy, and neither records live execution or inventory management. Both were audited against a [claim ledger](audit/CLAIM_LEDGER.md) that records sources, qualifications and withdrawn wording; the corrections are [published in full](audit/CORRECTIONS.md). The [audit guide](audit/README.md) describes the ledger's scope (a spot check, not a certification of every sentence) and the private-source limitations, and the [reproduction record](audit/REPRODUCTION.md) distinguishes regenerated outputs from retained historical reports.
+P7 and P8 demonstrate research construction and inference practice; neither establishes a tradable strategy, and neither records live execution or inventory management. Both were audited against a [claim ledger](audit/CLAIM_LEDGER.md) that records sources and qualifications as well as withdrawn wording; the corrections are [published in full](audit/CORRECTIONS.md). The [audit guide](audit/README.md) describes the ledger's scope (a spot check, not a certification of every sentence) and the private-source limitations, and the [reproduction record](audit/REPRODUCTION.md) distinguishes regenerated outputs from retained historical reports.
 
 P9 is the first project run under a frozen prospective protocol. Its post-mortem, P10, is not yet in the claim ledger. Instead, its tests check every numeric token in the team's submitted strategy Description against its outputs and a list of fixed facts, with one documented exception (an exchange rate quoted as 1.335), and tie the key sentences to the fields they quote.
 
-Build dates: P1–P6 spring 2026, P7–P8 September 2026, P9–P10 November 2026. Methods, dependencies and available outputs are documented within each project.
+Build dates: P1–P6 spring 2026, P7–P8 September 2026, P9–P10 November 2026. Each project documents its methods and dependencies and says which outputs are available.
 
 ## Index
 

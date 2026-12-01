@@ -1,4 +1,4 @@
-# P9 — UMushroom UK Investment Competition 2026: event-adjusted risk model
+# P9: Event-adjusted risk model for the UMushroom UK Investment Competition 2026
 
 [Portfolio home](../README.md)
 
@@ -76,7 +76,7 @@ The headline holds across every variant.
 | Applied Materials | ±10.4% | EarningsWatcher | 6 Nov 2026 | Published expected move into the 12 Nov report |
 | Walmart | ±4.6% | Benzinga | August 2026 (previous report) | Published expected move for the August report; stand-in until rechecked |
 | Home Depot | ±4.2% | Benzinga | August 2026 (previous report) | Published expected move for the August report; stand-in until rechecked |
-| BAE Systems, Rolls-Royce | ±3.0% | Assumption | — | No listed options; tested at 0% and 5% |
+| BAE Systems, Rolls-Royce | ±3.0% | Assumption | n/a | No listed options; tested at 0% and 5% |
 
 The option expiry and exact method behind each published move were not recorded, a gap in provenance. Each input is rechecked the day before its report; a changed input is logged as a new dated row, and the 6 Nov run is kept as the frozen baseline.
 

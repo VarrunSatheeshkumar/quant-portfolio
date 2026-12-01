@@ -1,4 +1,4 @@
-# P10 — UMushroom UK Investment Competition 2026: post-mortem
+# P10: Post-mortem of the UMushroom UK Investment Competition 2026
 
 [Portfolio home](../README.md) · [P9, the pre-trade risk model](../p9_umushroom_event_risk/)
 

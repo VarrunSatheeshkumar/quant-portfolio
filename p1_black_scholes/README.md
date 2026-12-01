@@ -63,6 +63,6 @@ Sample output for S=100, K=100, T=0.5yr, r=5%, σ=20%:
 ```
 Call: £6.8887
 Put:  £4.4197
-Put-call parity: ✓
+Put-call parity: 2.469009 vs 2.469009
 American put early-exercise premium: £0.24
 ```

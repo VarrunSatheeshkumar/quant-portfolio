@@ -52,7 +52,7 @@ Mean market-wide liquidation notional in the touch bar and the next three five-m
 
 - Question: whether liquidation prints occur at mapped levels more than at unmapped ones.
 - Established: see the measurements above.
-- Unresolved: whether prints at the touched level and side exceed those at matched unmapped levels — the statistic does not condition on the touched level or its side.
+- Unresolved: whether prints at the touched level and side exceed those at matched unmapped levels; the statistic does not condition on the touched level or its side.
 - Decision: stopped. The "100 %" and "5.3×" headline is withdrawn and the bucket figures are kept as descriptions; no level-specific statistic was built, because the existing statistic does not condition on the touched level, a print follows 92.4 % of empty touches, and the sample includes sealed-block days.
 
 ### One touch, from map state to measurement
@@ -88,7 +88,7 @@ The matched difference is −7.1 bps; under independent per-print relabelling (m
 
 - Question: whether price continues after liquidation prints the map did not predict.
 - Established: see the measurements above.
-- Unresolved: the observation unit (53,088 prints share bars and days on 61 day-blocks, and the origin of the 14 blocks beyond the 47 first-of-month days was not verified); the placebo's null (independent per-print relabelling, min cell 3 against 15 for the real difference); the mechanism behind the measured continuation — anticipation was tested privately through two implications and both were inconclusive.
+- Unresolved: the observation unit (53,088 prints share bars and days on 61 day-blocks, and the origin of the 14 blocks beyond the 47 first-of-month days was not verified); the placebo's null (independent per-print relabelling, min cell 3 against 15 for the real difference); the mechanism behind the measured continuation (anticipation was tested privately through two implications and both were inconclusive).
 - Decision: retain the three intervals as measurements at the print unit; leave the question unresolved. The randomisation sentence and the mechanism sentence are withdrawn. Resolution would require recomputing the interval with prints sharing a bar counted once, on the same day blocks; that has not been done.
 
 <a id="the-other-four-framings"></a>
@@ -99,7 +99,7 @@ Framing 1 = matched difference without an interval plus an absolute-move slope w
 
 <a id="framing-1"></a>
 
-#### Framing 1 — Cluster versus matched empty levels
+#### Framing 1: Cluster versus matched empty levels
 
 Framing 1's matched difference (+8.7 bps over 11 cells) has no interval; its absolute-move slope has an interval [197, 446] and MDE 172. The public within-cell regression of absolute 60-minute move (bps) on map share has slope +332 [197, 446]; the private v2 regression of absolute move (decimal) on log share had slope −0.00053 [−0.00065, −0.00004]. The specifications differ and do not support a common directional conclusion.
 
@@ -107,19 +107,19 @@ The registered v2 statistic was a ratio of mean signed continuations after clust
 
 <a id="framing-2"></a>
 
-#### Framing 2 — Flow relative to depth
+#### Framing 2: Flow relative to depth
 
 Framing 2: slope −0.09 [−0.63, 0.42], MDE 0.75 bps per unit log-pressure, n 4,036 on 70 book days.
 
 <a id="framing-3"></a>
 
-#### Framing 3 — Cluster age
+#### Framing 3: Cluster age
 
 Framing 3: raw slope −11.6 [−17.7, −6.4] bps per unit log-age, MDE 8.0, n 28,220 on 1,373 days; the momentum-controlled slope is −2.8 with no interval. The momentum control is not in the v3 registration and is present in the completed analysis; the docstring gives its rationale.
 
 <a id="framing-4"></a>
 
-#### Framing 4 — Weekend and Asia comparisons
+#### Framing 4: Weekend and Asia comparisons
 
 Framing 4's differences (weekend −1.4 bps over 178 cells; Asia +1.2 bps over 45 cells) have no intervals.
 
@@ -128,7 +128,7 @@ Framing 4's differences (weekend −1.4 bps over 178 cells; Asia +1.2 bps over 4
 - Question: whether the response appears through a cluster relative to matched empty levels (1), when flow is scaled by the depth waiting for it (2), by cluster age (3), or when liquidity providers are thin (4).
 - Established: see the measurements above.
 - Unresolved: framing 1's direction (the two stored regressions differ in specification and the registered v2 statistic is not among them); framing 3's controlled slope has no interval and the control is not in the v3 registration.
-- Decision: framings 1, 2 and 4 stopped — nothing further was computed: the registered v2 statistic was a ratio that is not among the stored statistics, framing 2's interval includes zero on 70 book days, and framing 4 has no intervals. Framing 3 remains unresolved; resolution would require an interval for the momentum-controlled contrast, which has not been computed.
+- Decision: framings 1, 2 and 4 stopped, and nothing further was computed: the registered v2 statistic was a ratio that is not among the stored statistics, framing 2's interval includes zero on 70 book days, and framing 4 has no intervals. Framing 3 remains unresolved; resolution would require an interval for the momentum-controlled contrast, which has not been computed.
 
 ### The volatility forecast
 
@@ -162,7 +162,7 @@ The option-fill file in the archive was not produced by the fetch code as writte
 - Question: whether any option structure could express the forecast at the 10 bps band, and what the measured difference over HAR would be worth per trade.
 - Established: see the measurements above.
 - Unresolved: which per-trade dispersion convention was intended (one side of the trade, or the paired difference); how the option-fill file was acquired; whether the same correlation applies to every structure (assumed, unsupported).
-- Decision: stopped. The economic conclusions are withdrawn and no repair was undertaken, because each input to them is unresolved — the dispersion convention, the cost basis and the file's provenance — and the formula's assumptions have no support in the artefacts.
+- Decision: stopped. The economic conclusions are withdrawn and no repair was undertaken, because each input to them (the dispersion convention, the cost basis and the file's provenance) is unresolved, and the formula's assumptions have no support in the artefacts.
 
 ## Relevance to a research or trading role
 
