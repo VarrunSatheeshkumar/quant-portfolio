@@ -14,4 +14,6 @@ Ledger class (a) denotes a stored or directly computed measurement, (b) an assum
 
 Diagnostic scripts d2–d4 expect `btc-public/` as the working directory; d1 and d5 expect `futures-public/`. Their existing `.out` files can be read without running anything. The records include previously reported measurements of inspected periods; publishing them does not make those periods untouched hold-outs. Private-source citations are provenance disclosures, not publicly reproducible proof.
 
+The 2026-12-01 edits to the claim ledger and evidence record were punctuation only and changed no content.
+
 P1–P6 are outside the research ledger's statistical audit. The portfolio's summaries of those projects should be read with their own methods and data limitations.

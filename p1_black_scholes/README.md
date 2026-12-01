@@ -59,7 +59,7 @@ python black_scholes.py
 
 Prices, Greeks, IV round-trip check, binomial tree convergence table, and four plots saved to `./plots/`.
 
-Sample output for S=100, K=100, T=0.5yr, r=5%, σ=20%:
+Sample output (abridged) for S=100, K=100, T=0.5yr, r=5%, σ=20%:
 ```
 Call: £6.8887
 Put:  £4.4197
